@@ -13,8 +13,7 @@ document.addEventListener("DOMContentLoaded", () => {
   // THEME SWITCHER
   const themeToggle = document.getElementById("themeToggle");
   const savedTheme = localStorage.getItem("theme");
-  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
-  let currentTheme = savedTheme || (prefersDark ? "dark" : "light");
+  let currentTheme = savedTheme || "light";
 
   const applyTheme = (theme) => {
     document.documentElement.dataset.theme =
